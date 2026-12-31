@@ -4,6 +4,11 @@
   --font-display: "Bricolage Grotesque", system-ui, sans-serif;
   --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-airwave-navy: #061B49;
+  --color-airwave-navy-light: #0C2B6E;
+  --color-airwave-blue: #0066CC;
+  --color-airwave-wave: #0088FF;
+  --color-airwave-sky: #38BDF8;
 }
 
 @layer base {
@@ -21,7 +26,7 @@
   }
 
   :focus-visible {
-    outline: 2px solid #0f766e;
+    outline: 2px solid #0066cc;
     outline-offset: 2px;
   }
 }
@@ -32,6 +37,34 @@
 
 .pb-safe {
   padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.airwave-hero-glow {
+  background:
+    radial-gradient(640px circle at 18% 0%, rgba(0, 136, 255, 0.14), transparent 60%),
+    radial-gradient(520px circle at 84% 16%, rgba(6, 27, 73, 0.08), transparent 62%);
+}
+
+.airwave-card-glow {
+  transition:
+    transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.airwave-card-glow:hover {
+  transform: translateY(-2px);
+  border-color: rgba(0, 102, 204, 0.28);
+  box-shadow:
+    0 14px 36px -14px rgba(0, 119, 230, 0.22),
+    0 4px 12px -4px rgba(6, 27, 73, 0.08);
+}
+
+.airwave-monogram-glow {
+  background:
+    radial-gradient(circle at 38% 64%, rgba(0, 136, 255, 0.26), transparent 58%),
+    radial-gradient(circle at 72% 28%, rgba(56, 189, 248, 0.18), transparent 55%),
+    linear-gradient(155deg, #ffffff 0%, #f0f6ff 100%);
 }
 
 @media (prefers-reduced-motion: reduce) {

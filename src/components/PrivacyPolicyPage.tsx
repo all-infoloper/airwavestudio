@@ -18,7 +18,7 @@ export function PrivacyPolicyPage({ app, onNavigate }: PrivacyPolicyPageProps) {
             e.preventDefault();
             onNavigate(`/apps/${app.slug}`);
           }}
-          className="inline-flex items-center gap-2 min-h-[40px] text-sm font-medium text-[#4B5563] hover:text-[#111827] transition-colors"
+          className="inline-flex items-center gap-2 min-h-[40px] text-sm font-medium text-[#42526B] hover:text-[#061B49] transition-colors"
         >
           <ArrowLeft className="w-4 h-4" aria-hidden="true" />
           <span>Kembali ke {app.name}</span>
@@ -35,16 +35,16 @@ export function PrivacyPolicyPage({ app, onNavigate }: PrivacyPolicyPageProps) {
               radiusClass="rounded-xl"
             />
             <div className="min-w-0">
-              <div className="text-xs font-medium text-[#0F766E]">
+              <div className="text-xs font-medium text-[#0066CC]">
                 Kebijakan Privasi Resmi
               </div>
-              <div className="text-sm font-semibold text-[#111827]">
+              <div className="text-sm font-semibold text-[#061B49]">
                 {app.name} · {STUDIO_CONFIG.name}
               </div>
             </div>
           </div>
 
-          <h1 className="font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-[#111827] leading-tight">
+          <h1 className="font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-[#061B49] leading-tight">
             {app.policyTitle ?? `Kebijakan Privasi ${app.name}`}
           </h1>
 
@@ -66,7 +66,7 @@ export function PrivacyPolicyPage({ app, onNavigate }: PrivacyPolicyPageProps) {
         <div className="divide-y divide-slate-900/6 mt-2">
           {app.policyArticles.map((article) => (
             <section key={article.number} className="py-6">
-              <h2 className="font-display text-lg font-bold text-[#111827]">
+              <h2 className="font-display text-lg font-bold text-[#061B49]">
                 {parseInt(article.number, 10)}. {article.title}
               </h2>
               <p className="text-sm sm:text-[15px] text-[#374151] leading-relaxed mt-2">
@@ -83,12 +83,12 @@ export function PrivacyPolicyPage({ app, onNavigate }: PrivacyPolicyPageProps) {
                 <ul className="mt-3 space-y-1.5 text-sm sm:text-[15px]">
                   {article.links.map((link) => (
                     <li key={link.url}>
-                      <span className="text-[#4B5563]">{link.label}: </span>
+                      <span className="text-[#42526B]">{link.label}: </span>
                       <a
                         href={link.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-[#0F766E] hover:underline break-all"
+                        className="text-[#0066CC] hover:underline break-all"
                       >
                         {link.url}
                       </a>
@@ -102,16 +102,16 @@ export function PrivacyPolicyPage({ app, onNavigate }: PrivacyPolicyPageProps) {
 
         {/* Metadata & Contact Footer */}
         <footer className="mt-4 pt-6 border-t border-slate-900/8 flex flex-col gap-4">
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-[#4B5563]">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-[#42526B]">
             <div>
               <span className="text-[#64748B] block text-xs">Package ID</span>
-              <span className="font-mono text-[#111827] break-all">
+              <span className="font-mono text-[#061B49] break-all">
                 {app.packageName}
               </span>
             </div>
             <div>
               <span className="text-[#64748B] block text-xs">Pengembang</span>
-              <span className="text-[#111827] font-medium">
+              <span className="text-[#061B49] font-medium">
                 {STUDIO_CONFIG.name}
               </span>
             </div>
@@ -122,7 +122,7 @@ export function PrivacyPolicyPage({ app, onNavigate }: PrivacyPolicyPageProps) {
               href={`mailto:${STUDIO_CONFIG.developerEmail}?subject=${encodeURIComponent(
                 `Pertanyaan Privasi — ${app.name}`
               )}`}
-              className="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2 text-sm font-semibold text-white bg-[#0F766E] hover:bg-[#115E59] rounded-xl transition-colors whitespace-nowrap shrink-0"
+              className="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2 text-sm font-semibold text-white bg-[#0066CC] hover:bg-[#0052A3] rounded-xl transition-colors whitespace-nowrap shrink-0"
             >
               <Mail className="w-4 h-4" aria-hidden="true" />
               <span>Hubungi {STUDIO_CONFIG.developerEmail}</span>
@@ -132,7 +132,7 @@ export function PrivacyPolicyPage({ app, onNavigate }: PrivacyPolicyPageProps) {
               href={app.playStoreUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-4 py-2 text-sm font-semibold text-[#111827] bg-slate-100 hover:bg-slate-200/80 rounded-xl transition-colors whitespace-nowrap shrink-0"
+              className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-4 py-2 text-sm font-semibold text-[#061B49] bg-slate-100 hover:bg-slate-200/80 rounded-xl transition-colors whitespace-nowrap shrink-0"
             >
               <span>Buka di Google Play</span>
               <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />

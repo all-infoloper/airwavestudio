@@ -5,12 +5,12 @@ interface StudioLogoProps {
   className?: string;
 }
 
-export function StudioLogo({ className = 'h-8 w-[120px]' }: StudioLogoProps) {
+export function StudioLogo({ className = 'h-8 w-[124px]' }: StudioLogoProps) {
   const [failed, setFailed] = useState(false);
 
   if (failed) {
     return (
-      <span className="font-display text-lg font-extrabold tracking-tight text-[#111827] whitespace-nowrap shrink-0">
+      <span className="font-display text-lg font-extrabold tracking-tight text-[#061B49] whitespace-nowrap shrink-0">
         {STUDIO_CONFIG.name}
       </span>
     );
@@ -25,7 +25,7 @@ export function StudioLogo({ className = 'h-8 w-[120px]' }: StudioLogoProps) {
         alt={STUDIO_CONFIG.name}
         referrerPolicy="no-referrer"
         onError={() => setFailed(true)}
-        className="w-full h-auto max-w-none scale-[1.08] mix-blend-multiply select-none pointer-events-none"
+        className="w-full h-auto max-w-none scale-[1.24] mix-blend-multiply select-none pointer-events-none"
       />
     </span>
   );

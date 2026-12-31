@@ -16,7 +16,7 @@ export function AppAdsPage({ onNavigate }: AppAdsPageProps) {
             e.preventDefault();
             onNavigate('/');
           }}
-          className="inline-flex items-center gap-2 min-h-[40px] text-sm font-medium text-[#4B5563] hover:text-[#111827] transition-colors"
+          className="inline-flex items-center gap-2 min-h-[40px] text-sm font-medium text-[#42526B] hover:text-[#061B49] transition-colors"
         >
           <ArrowLeft className="w-4 h-4" aria-hidden="true" />
           <span>Kembali ke Beranda</span>
@@ -24,11 +24,11 @@ export function AppAdsPage({ onNavigate }: AppAdsPageProps) {
       </div>
 
       <section className="max-w-2xl">
-        <h1 className="font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-[#111827]">
+        <h1 className="font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-[#061B49]">
           Transparansi Iklan &amp; Privasi
         </h1>
-        <p className="text-sm sm:text-[15px] text-[#4B5563] leading-relaxed mt-3">
-          Informasi resmi otorisasi inventaris iklan Google AdMob (<code className="font-mono text-[13px] text-[#111827] bg-slate-200/60 px-1.5 py-0.5 rounded">app-ads.txt</code>) serta tautan kebijakan privasi seluruh aplikasi dan game {STUDIO_CONFIG.name}.
+        <p className="text-sm sm:text-[15px] text-[#42526B] leading-relaxed mt-3">
+          Informasi resmi otorisasi inventaris iklan Google AdMob (<code className="font-mono text-[13px] text-[#061B49] bg-slate-200/60 px-1.5 py-0.5 rounded">app-ads.txt</code>) serta tautan kebijakan privasi seluruh aplikasi dan game {STUDIO_CONFIG.name}.
         </p>
       </section>
 
@@ -36,7 +36,7 @@ export function AppAdsPage({ onNavigate }: AppAdsPageProps) {
       <section className="mt-8 bg-white rounded-2xl border border-slate-900/8 p-5 sm:p-7">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
-            <h2 className="font-display text-lg sm:text-xl font-bold text-[#111827]">
+            <h2 className="font-display text-lg sm:text-xl font-bold text-[#061B49]">
               Berkas app-ads.txt Resmi
             </h2>
             <p className="text-xs sm:text-sm text-[#64748B] mt-1">
@@ -47,7 +47,7 @@ export function AppAdsPage({ onNavigate }: AppAdsPageProps) {
             href="/app-ads.txt"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-4 text-sm font-semibold text-white bg-[#0F766E] hover:bg-[#115E59] rounded-xl transition-colors whitespace-nowrap shrink-0"
+            className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-4 text-sm font-semibold text-white bg-[#0066CC] hover:bg-[#0052A3] rounded-xl transition-colors whitespace-nowrap shrink-0"
           >
             <span>Buka /app-ads.txt</span>
             <ExternalLink className="w-4 h-4" aria-hidden="true" />
@@ -57,7 +57,7 @@ export function AppAdsPage({ onNavigate }: AppAdsPageProps) {
 
       {/* Public directory of all app privacy policies */}
       <section className="mt-6 bg-white rounded-2xl border border-slate-900/8 p-5 sm:p-7">
-        <h2 className="font-display text-lg sm:text-xl font-bold text-[#111827]">
+        <h2 className="font-display text-lg sm:text-xl font-bold text-[#061B49]">
           Kebijakan Privasi per Aplikasi
         </h2>
         <p className="text-xs sm:text-sm text-[#64748B] mt-1">
@@ -71,7 +71,7 @@ export function AppAdsPage({ onNavigate }: AppAdsPageProps) {
               className="py-4 first:pt-0 last:pb-0 flex flex-col sm:flex-row sm:items-center justify-between gap-2"
             >
               <div className="min-w-0">
-                <div className="text-sm sm:text-[15px] font-bold text-[#111827]">
+                <div className="text-sm sm:text-[15px] font-bold text-[#061B49]">
                   {app.name}
                 </div>
                 <div className="text-xs text-[#64748B] mt-0.5 tabular-nums">
@@ -84,7 +84,7 @@ export function AppAdsPage({ onNavigate }: AppAdsPageProps) {
                   e.preventDefault();
                   onNavigate(`/apps/${app.slug}/privacy`);
                 }}
-                className="inline-flex items-center min-h-[40px] text-sm font-semibold text-[#0F766E] hover:underline whitespace-nowrap shrink-0"
+                className="inline-flex items-center min-h-[40px] text-sm font-semibold text-[#0066CC] hover:underline whitespace-nowrap shrink-0"
               >
                 Baca Kebijakan
               </a>
@@ -96,16 +96,16 @@ export function AppAdsPage({ onNavigate }: AppAdsPageProps) {
       {/* Contact */}
       <section className="mt-6 bg-white rounded-2xl border border-slate-900/8 p-5 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h2 className="font-display text-lg font-bold text-[#111827]">
+          <h2 className="font-display text-lg font-bold text-[#061B49]">
             Kontak Pengembang
           </h2>
-          <p className="text-sm text-[#4B5563] mt-1">
+          <p className="text-sm text-[#42526B] mt-1">
             Pertanyaan terkait privasi, iklan, atau dukungan aplikasi dapat dikirim melalui email resmi kami.
           </p>
         </div>
         <a
           href={`mailto:${STUDIO_CONFIG.developerEmail}`}
-          className="inline-flex items-center justify-center gap-2 min-h-[44px] px-4 text-sm font-semibold text-[#111827] bg-slate-100 hover:bg-slate-200/80 rounded-xl transition-colors whitespace-nowrap shrink-0"
+          className="inline-flex items-center justify-center gap-2 min-h-[44px] px-4 text-sm font-semibold text-[#061B49] bg-slate-100 hover:bg-slate-200/80 rounded-xl transition-colors whitespace-nowrap shrink-0"
         >
           <Mail className="w-4 h-4" aria-hidden="true" />
           <span>{STUDIO_CONFIG.developerEmail}</span>

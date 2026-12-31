@@ -121,7 +121,7 @@ export default function App() {
       : undefined;
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F6F8F9] text-[#111827]">
+    <div className="min-h-screen flex flex-col bg-[#F5F8FC] text-[#0B1528]">
       <Header route={route} onNavigate={navigate} />
 
       <main className="flex-1 w-full">
@@ -146,7 +146,7 @@ export default function App() {
         <div
           role="status"
           aria-live="polite"
-          className="fixed bottom-20 md:bottom-6 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl bg-[#111827] text-white text-xs sm:text-sm font-medium shadow-lg whitespace-nowrap"
+          className="fixed bottom-20 md:bottom-6 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl bg-[#061B49] text-white text-xs sm:text-sm font-medium shadow-lg whitespace-nowrap"
         >
           {toast}
         </div>

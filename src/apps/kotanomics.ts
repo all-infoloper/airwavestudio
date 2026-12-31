@@ -14,9 +14,9 @@ const kotanomics: StudioApp = {
   androidMin: 'Android 8.0+',
   storageMode: 'Lokal di Perangkat',
   adsLabel: 'Google AdMob',
-  packageName: 'com.aistudio.kotahidup.xkqmvz',
+  packageName: 'airwave.kotanomics',
   playStoreUrl:
-    'https://play.google.com/store/apps/details?id=com.aistudio.kotahidup.xkqmvz',
+    'https://play.google.com/store/apps/details?id=airwave.kotanomics',
   icon: '/assets/aistudio/Logo_Permainan_Kota_dan_Pertumbuhan_Ekonomi_64efc394.png',
   iconScaleClass: 'scale-100',
   iconBgClass: 'bg-[#1F8DFF]',

@@ -43,7 +43,7 @@ export function MobileBottomNav({ route, onNavigate }: MobileBottomNavProps) {
   return (
     <nav
       aria-label="Navigasi bawah seluler"
-      className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-900/10 pb-safe"
+      className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/92 backdrop-blur-md border-t border-[#061B49]/10 pb-safe"
     >
       <div className={`grid ${colClass} h-14`}>
         {items.map(({ label, hash, active, Icon }) => (
@@ -56,8 +56,8 @@ export function MobileBottomNav({ route, onNavigate }: MobileBottomNavProps) {
             }}
             className={`flex flex-col items-center justify-center min-h-[44px] gap-0.5 px-1 text-[11px] transition-colors whitespace-nowrap shrink-0 ${
               active
-                ? 'text-[#0F766E] font-semibold'
-                : 'text-[#64748B] font-medium hover:text-[#111827]'
+                ? 'text-[#0066CC] font-semibold'
+                : 'text-[#64748B] font-medium hover:text-[#061B49]'
             }`}
             aria-current={active ? 'page' : undefined}
           >

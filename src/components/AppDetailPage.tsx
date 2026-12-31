@@ -33,7 +33,7 @@ export function AppDetailPage({ app, onNavigate, onCopy }: AppDetailPageProps) {
             e.preventDefault();
             onNavigate('/');
           }}
-          className="inline-flex items-center gap-2 min-h-[40px] text-sm font-medium text-[#4B5563] hover:text-[#111827] transition-colors"
+          className="inline-flex items-center gap-2 min-h-[40px] text-sm font-medium text-[#42526B] hover:text-[#061B49] transition-colors"
         >
           <ArrowLeft className="w-4 h-4" aria-hidden="true" />
           <span>Kembali ke Daftar Aplikasi</span>
@@ -49,10 +49,10 @@ export function AppDetailPage({ app, onNavigate, onCopy }: AppDetailPageProps) {
         />
 
         <div className="flex-1 min-w-0">
-          <h1 className="font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-[#111827] leading-tight">
+          <h1 className="font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-[#061B49] leading-tight">
             {app.name}
           </h1>
-          <div className="text-sm text-[#0F766E] font-semibold mt-1">
+          <div className="text-sm text-[#0066CC] font-semibold mt-1">
             {STUDIO_CONFIG.name}
           </div>
           <div className="text-xs sm:text-sm text-[#64748B] mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-0.5 tabular-nums">
@@ -69,7 +69,7 @@ export function AppDetailPage({ app, onNavigate, onCopy }: AppDetailPageProps) {
               href={app.playStoreUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-[48px] px-6 py-2.5 text-sm font-semibold text-white bg-[#0F766E] hover:bg-[#115E59] rounded-xl transition-colors whitespace-nowrap shrink-0"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-[48px] px-6 py-2.5 text-sm font-semibold text-white bg-[#0066CC] hover:bg-[#0052A3] rounded-xl transition-colors whitespace-nowrap shrink-0"
             >
               <span>Buka di Google Play</span>
               <ExternalLink className="w-4 h-4" aria-hidden="true" />
@@ -82,9 +82,9 @@ export function AppDetailPage({ app, onNavigate, onCopy }: AppDetailPageProps) {
                   e.preventDefault();
                   onNavigate(`/apps/${app.slug}/privacy`);
                 }}
-                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 min-h-[48px] px-4 py-2.5 text-sm font-semibold text-[#111827] bg-white border border-slate-900/12 hover:bg-slate-50 rounded-xl transition-colors whitespace-nowrap shrink-0"
+                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 min-h-[48px] px-4 py-2.5 text-sm font-semibold text-[#061B49] bg-white border border-slate-900/12 hover:bg-slate-50 rounded-xl transition-colors whitespace-nowrap shrink-0"
               >
-                <ShieldCheck className="w-4 h-4 text-[#0F766E]" aria-hidden="true" />
+                <ShieldCheck className="w-4 h-4 text-[#0066CC]" aria-hidden="true" />
                 <span>Kebijakan Privasi</span>
               </a>
 
@@ -92,7 +92,7 @@ export function AppDetailPage({ app, onNavigate, onCopy }: AppDetailPageProps) {
                 type="button"
                 onClick={() => onCopy(getAppShareUrl(), 'Tautan aplikasi disalin')}
                 aria-label="Bagikan tautan halaman aplikasi"
-                className="inline-flex items-center justify-center min-h-[48px] min-w-[48px] px-3 text-[#4B5563] bg-white border border-slate-900/12 hover:text-[#111827] hover:bg-slate-50 rounded-xl transition-colors cursor-pointer shrink-0"
+                className="inline-flex items-center justify-center min-h-[48px] min-w-[48px] px-3 text-[#42526B] bg-white border border-slate-900/12 hover:text-[#061B49] hover:bg-slate-50 rounded-xl transition-colors cursor-pointer shrink-0"
               >
                 <Share2 className="w-4 h-4" aria-hidden="true" />
               </button>
@@ -109,25 +109,25 @@ export function AppDetailPage({ app, onNavigate, onCopy }: AppDetailPageProps) {
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-y-4 gap-x-6 min-w-[280px] tabular-nums">
           <div>
             <div className="text-xs text-[#64748B]">Versi</div>
-            <div className="text-sm font-semibold text-[#111827] mt-0.5">
+            <div className="text-sm font-semibold text-[#061B49] mt-0.5">
               {app.version}
             </div>
           </div>
           <div>
             <div className="text-xs text-[#64748B]">Rating Konten</div>
-            <div className="text-sm font-semibold text-[#111827] mt-0.5">
+            <div className="text-sm font-semibold text-[#061B49] mt-0.5">
               {app.contentRating}
             </div>
           </div>
           <div>
             <div className="text-xs text-[#64748B]">Sistem Minimum</div>
-            <div className="text-sm font-semibold text-[#111827] mt-0.5">
+            <div className="text-sm font-semibold text-[#061B49] mt-0.5">
               {app.androidMin}
             </div>
           </div>
           <div>
             <div className="text-xs text-[#64748B]">Penyimpanan</div>
-            <div className="text-sm font-semibold text-[#111827] mt-0.5">
+            <div className="text-sm font-semibold text-[#061B49] mt-0.5">
               {app.storageMode}
             </div>
           </div>
@@ -139,7 +139,7 @@ export function AppDetailPage({ app, onNavigate, onCopy }: AppDetailPageProps) {
         <div className="rounded-2xl overflow-hidden border border-slate-900/8 bg-white">
           <AppBanner app={app} aspectClass="aspect-[16/9]" />
         </div>
-        <p className="text-sm text-[#4B5563] mt-3 leading-relaxed">
+        <p className="text-sm text-[#42526B] mt-3 leading-relaxed">
           {app.summary}
         </p>
       </section>
@@ -149,7 +149,7 @@ export function AppDetailPage({ app, onNavigate, onCopy }: AppDetailPageProps) {
         <div
           role="tablist"
           aria-label="Bagian informasi aplikasi"
-          className="flex items-center gap-1 p-1 bg-slate-200/70 rounded-xl w-full sm:w-auto sm:inline-flex mb-7"
+          className="flex items-center gap-1 p-1 bg-[#E7EEF7] rounded-xl w-full sm:w-auto sm:inline-flex mb-7"
         >
           {(
             [
@@ -167,8 +167,8 @@ export function AppDetailPage({ app, onNavigate, onCopy }: AppDetailPageProps) {
                 onClick={() => setTab(item.id)}
                 className={`flex-1 sm:flex-none min-h-[40px] px-4 text-xs sm:text-sm font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                   active
-                    ? 'bg-white text-[#111827] shadow-sm'
-                    : 'text-[#4B5563] hover:text-[#111827]'
+                    ? 'bg-white text-[#061B49] shadow-sm'
+                    : 'text-[#42526B] hover:text-[#061B49]'
                 }`}
               >
                 {item.label}
@@ -181,7 +181,7 @@ export function AppDetailPage({ app, onNavigate, onCopy }: AppDetailPageProps) {
         {tab === 'overview' && (
           <div className="space-y-8">
             <div className="space-y-4 max-w-[68ch]">
-              <h2 className="font-display text-2xl font-bold text-[#111827]">
+              <h2 className="font-display text-2xl font-bold text-[#061B49]">
                 Tentang {app.kind === 'game' ? 'game ini' : 'aplikasi ini'}
               </h2>
               {app.aboutParagraphs.map((paragraph, idx) => (
@@ -195,7 +195,7 @@ export function AppDetailPage({ app, onNavigate, onCopy }: AppDetailPageProps) {
             </div>
 
             <div className="pt-6 border-t border-slate-900/8">
-              <h2 className="font-display text-xl sm:text-2xl font-bold text-[#111827] mb-5">
+              <h2 className="font-display text-xl sm:text-2xl font-bold text-[#061B49] mb-5">
                 Fitur Utama
               </h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6">
@@ -204,10 +204,10 @@ export function AppDetailPage({ app, onNavigate, onCopy }: AppDetailPageProps) {
                     key={feat.number}
                     className="pb-5 border-b border-slate-900/6 sm:border-b-0 sm:pb-0"
                   >
-                    <h3 className="font-display text-base sm:text-lg font-bold text-[#111827]">
+                    <h3 className="font-display text-base sm:text-lg font-bold text-[#061B49]">
                       {feat.number}. {feat.title}
                     </h3>
-                    <p className="text-sm text-[#4B5563] leading-relaxed mt-1.5">
+                    <p className="text-sm text-[#42526B] leading-relaxed mt-1.5">
                       {feat.description}
                     </p>
                   </div>
@@ -218,7 +218,7 @@ export function AppDetailPage({ app, onNavigate, onCopy }: AppDetailPageProps) {
             {/* Game-specific: Buildings & Transport */}
             {app.buildingGroups && (
               <div className="pt-6 border-t border-slate-900/8">
-                <h2 className="font-display text-xl sm:text-2xl font-bold text-[#111827] mb-4">
+                <h2 className="font-display text-xl sm:text-2xl font-bold text-[#061B49] mb-4">
                   Bangunan &amp; Sistem Kota
                 </h2>
                 <div className="bg-white rounded-2xl border border-slate-900/8 divide-y divide-slate-900/6">
@@ -227,20 +227,20 @@ export function AppDetailPage({ app, onNavigate, onCopy }: AppDetailPageProps) {
                       key={group.category}
                       className="p-4 sm:px-6 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-6"
                     >
-                      <div className="sm:w-44 shrink-0 text-sm font-semibold text-[#111827]">
+                      <div className="sm:w-44 shrink-0 text-sm font-semibold text-[#061B49]">
                         {group.category}
                       </div>
-                      <div className="text-sm text-[#4B5563] leading-relaxed">
+                      <div className="text-sm text-[#42526B] leading-relaxed">
                         {group.items.join(' · ')}
                       </div>
                     </div>
                   ))}
                   {app.transportModes && (
                     <div className="p-4 sm:px-6 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-6">
-                      <div className="sm:w-44 shrink-0 text-sm font-semibold text-[#111827]">
+                      <div className="sm:w-44 shrink-0 text-sm font-semibold text-[#061B49]">
                         Moda Transportasi
                       </div>
-                      <div className="text-sm text-[#4B5563] leading-relaxed">
+                      <div className="text-sm text-[#42526B] leading-relaxed">
                         {app.transportModes.join(' · ')}
                       </div>
                     </div>
@@ -252,7 +252,7 @@ export function AppDetailPage({ app, onNavigate, onCopy }: AppDetailPageProps) {
             {/* Homas-specific: Formula Notes */}
             {app.formulaNotes && (
               <div className="pt-6 border-t border-slate-900/8">
-                <h2 className="font-display text-xl sm:text-2xl font-bold text-[#111827] mb-4">
+                <h2 className="font-display text-xl sm:text-2xl font-bold text-[#061B49] mb-4">
                   Cara Kerja Estimasi Stok
                 </h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -261,20 +261,20 @@ export function AppDetailPage({ app, onNavigate, onCopy }: AppDetailPageProps) {
                       key={item.title}
                       className="bg-white rounded-2xl border border-slate-900/8 p-5"
                     >
-                      <h3 className="text-sm font-bold text-[#111827]">
+                      <h3 className="text-sm font-bold text-[#061B49]">
                         {item.title}
                       </h3>
-                      <code className="block font-mono text-[12px] sm:text-[13px] text-[#0F766E] bg-[#0F766E]/6 rounded-lg px-3 py-2 mt-3 leading-relaxed">
+                      <code className="block font-mono text-[12px] sm:text-[13px] text-[#0066CC] bg-[#0066CC]/6 rounded-lg px-3 py-2 mt-3 leading-relaxed">
                         {item.formula}
                       </code>
-                      <p className="text-xs sm:text-sm text-[#4B5563] mt-3 leading-relaxed">
+                      <p className="text-xs sm:text-sm text-[#42526B] mt-3 leading-relaxed">
                         {item.example}
                       </p>
                     </div>
                   ))}
                 </div>
                 {app.disclaimer && (
-                  <p className="text-xs sm:text-sm text-[#4B5563] mt-4 leading-relaxed max-w-[68ch]">
+                  <p className="text-xs sm:text-sm text-[#42526B] mt-4 leading-relaxed max-w-[68ch]">
                     Catatan: {app.disclaimer}
                   </p>
                 )}
@@ -286,20 +286,20 @@ export function AppDetailPage({ app, onNavigate, onCopy }: AppDetailPageProps) {
         {/* Data Safety Tab */}
         {tab === 'safety' && (
           <div className="bg-white rounded-2xl border border-slate-900/8 p-5 sm:p-8">
-            <h2 className="font-display text-xl sm:text-2xl font-bold text-[#111827]">
+            <h2 className="font-display text-xl sm:text-2xl font-bold text-[#061B49]">
               Ringkasan Keamanan Data
             </h2>
-            <p className="text-sm text-[#4B5563] mt-2 leading-relaxed max-w-2xl">
+            <p className="text-sm text-[#42526B] mt-2 leading-relaxed max-w-2xl">
               Ringkasan cara {app.name} menangani data di perangkat Anda sesuai standar keterbukaan Google Play Store.
             </p>
 
             <div className="mt-6 divide-y divide-slate-900/8">
               {app.dataSafety.map((item) => (
                 <div key={item.title} className="py-4 first:pt-0 last:pb-0">
-                  <div className="text-sm sm:text-[15px] font-semibold text-[#111827]">
+                  <div className="text-sm sm:text-[15px] font-semibold text-[#061B49]">
                     {item.title}
                   </div>
-                  <p className="text-sm text-[#4B5563] mt-1 leading-relaxed">
+                  <p className="text-sm text-[#42526B] mt-1 leading-relaxed">
                     {item.detail}
                   </p>
                 </div>
@@ -316,7 +316,7 @@ export function AppDetailPage({ app, onNavigate, onCopy }: AppDetailPageProps) {
                   e.preventDefault();
                   onNavigate(`/apps/${app.slug}/privacy`);
                 }}
-                className="text-sm font-semibold text-[#0F766E] hover:underline whitespace-nowrap shrink-0"
+                className="text-sm font-semibold text-[#0066CC] hover:underline whitespace-nowrap shrink-0"
               >
                 Baca kebijakan privasi lengkap
               </a>
@@ -328,7 +328,7 @@ export function AppDetailPage({ app, onNavigate, onCopy }: AppDetailPageProps) {
         {tab === 'privacy' && (
           <div className="bg-white rounded-2xl border border-slate-900/8 p-5 sm:p-8">
             <div className="pb-5 border-b border-slate-900/8">
-              <h2 className="font-display text-xl sm:text-2xl font-bold text-[#111827]">
+              <h2 className="font-display text-xl sm:text-2xl font-bold text-[#061B49]">
                 {app.policyTitle ?? `Kebijakan Privasi — ${app.name}`}
               </h2>
               <p className="text-xs sm:text-sm text-[#64748B] mt-1 tabular-nums">
@@ -343,10 +343,10 @@ export function AppDetailPage({ app, onNavigate, onCopy }: AppDetailPageProps) {
             <div className="mt-6 space-y-5">
               {app.policyArticles.slice(0, 4).map((article) => (
                 <div key={article.number}>
-                  <h3 className="text-sm sm:text-base font-bold text-[#111827]">
+                  <h3 className="text-sm sm:text-base font-bold text-[#061B49]">
                     {parseInt(article.number, 10)}. {article.title}
                   </h3>
-                  <p className="text-sm text-[#4B5563] leading-relaxed mt-1">
+                  <p className="text-sm text-[#42526B] leading-relaxed mt-1">
                     {article.content}
                   </p>
                 </div>
@@ -360,7 +360,7 @@ export function AppDetailPage({ app, onNavigate, onCopy }: AppDetailPageProps) {
                   e.preventDefault();
                   onNavigate(`/apps/${app.slug}/privacy`);
                 }}
-                className="inline-flex items-center justify-center min-h-[44px] px-5 py-2 text-sm font-semibold text-white bg-[#0F766E] hover:bg-[#115E59] rounded-xl transition-colors whitespace-nowrap shrink-0"
+                className="inline-flex items-center justify-center min-h-[44px] px-5 py-2 text-sm font-semibold text-white bg-[#0066CC] hover:bg-[#0052A3] rounded-xl transition-colors whitespace-nowrap shrink-0"
               >
                 Baca Kebijakan Lengkap
               </a>
@@ -372,14 +372,14 @@ export function AppDetailPage({ app, onNavigate, onCopy }: AppDetailPageProps) {
       {/* Developer Info */}
       <section className="mt-10 pt-6 border-t border-slate-900/8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-sm">
         <div>
-          <div className="font-semibold text-[#111827]">
+          <div className="font-semibold text-[#061B49]">
             Dukungan Pengembang
           </div>
-          <div className="text-[#4B5563] mt-0.5">
+          <div className="text-[#42526B] mt-0.5">
             {STUDIO_CONFIG.name} ·{' '}
             <a
               href={`mailto:${STUDIO_CONFIG.developerEmail}`}
-              className="text-[#0F766E] hover:underline break-all"
+              className="text-[#0066CC] hover:underline break-all"
             >
               {STUDIO_CONFIG.developerEmail}
             </a>

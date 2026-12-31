@@ -14,7 +14,7 @@ export function AppIcon({
   radiusClass = 'rounded-2xl',
 }: AppIconProps) {
   const [failed, setFailed] = useState(false);
-  const bgClass = app.iconBgClass || 'bg-[#0F766E]';
+  const bgClass = app.iconBgClass || 'bg-[#061B49]';
   const scaleClass = app.iconScaleClass || 'scale-100';
 
   if (failed) {
@@ -63,7 +63,7 @@ export function AppBanner({
   if (failed) {
     return (
       <div
-        className={`${aspectClass} ${className} bg-gradient-to-br from-[#0F766E]/15 via-[#E2ECEB] to-[#F6F8F9] flex flex-col items-center justify-center gap-2 text-[#0F766E] p-6`}
+        className={`${aspectClass} ${className} bg-gradient-to-br from-[#0088FF]/15 via-[#E8F1FC] to-[#F5F8FC] flex flex-col items-center justify-center gap-2 text-[#0066CC] p-6`}
         role="img"
         aria-label={`Banner ${app.name}`}
       >
@@ -72,7 +72,7 @@ export function AppBanner({
         ) : (
           <Home className="w-10 h-10 opacity-80" aria-hidden="true" />
         )}
-        <span className="font-display font-bold text-lg text-[#111827]">
+        <span className="font-display font-bold text-lg text-[#061B49]">
           {app.name}
         </span>
       </div>
@@ -80,7 +80,7 @@ export function AppBanner({
   }
 
   return (
-    <div className={`${aspectClass} ${className} overflow-hidden bg-[#E7ECEE]`}>
+    <div className={`${aspectClass} ${className} overflow-hidden bg-[#E7EEF7]`}>
       <img
         src={app.banner}
         alt={`Ilustrasi utama ${app.name}`}
