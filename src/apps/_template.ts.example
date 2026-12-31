@@ -1,0 +1,81 @@
+import type { StudioApp } from './types';
+
+/**
+ * Cara menambah aplikasi atau game baru:
+ * 1. Duplikat file ini lalu ubah namanya menjadi, misalnya: nama-game.ts (tanpa garis bawah di depan).
+ * 2. Ganti isi slug, name, gambar (icon & banner), packageName, playStoreUrl, deskripsi, dan kebijakan privasi.
+ * 3. Simpan — aplikasi otomatis muncul di Beranda, Header, Footer, navigasi mobile, dan halaman Kebijakan Privasi.
+ */
+const namaAppBaru: StudioApp = {
+  order: 3,
+  slug: 'nama-app-baru',
+  name: 'Nama Aplikasi Baru',
+  shortTagline: 'Ringkasan singkat satu kalimat mengenai aplikasi atau game ini.',
+  kind: 'game', // 'game' atau 'app'
+  categoryLabel: 'Game · Kasual',
+  version: '1.0',
+  releaseStatus: 'Tersedia untuk Android',
+  contentRating: 'Semua Umur',
+  androidMin: 'Android 8.0+',
+  storageMode: 'Lokal di Perangkat',
+  adsLabel: 'Google AdMob',
+  packageName: 'com.airwavestudio.namaappbaru',
+  playStoreUrl:
+    'https://play.google.com/store/apps/details?id=com.airwavestudio.namaappbaru',
+  icon: '/src/assets/images/icon_baru.jpg',
+  iconScaleClass: 'scale-100',
+  iconBgClass: 'bg-[#0F766E]',
+  banner: '/src/assets/images/banner_baru.jpg',
+  summary: 'Deskripsi singkat untuk bagian atas halaman detail.',
+  aboutParagraphs: [
+    'Paragraf pertama menjelaskan konsep utama aplikasi atau game Anda.',
+    'Paragraf kedua menjelaskan keunggulan atau pengalaman bermain/menggunakannya.',
+  ],
+  features: [
+    {
+      number: '01',
+      title: 'Fitur Pertama',
+      description: 'Penjelasan singkat fitur pertama.',
+    },
+    {
+      number: '02',
+      title: 'Fitur Kedua',
+      description: 'Penjelasan singkat fitur kedua.',
+    },
+  ],
+  dataSafety: [
+    {
+      title: 'Tanpa akun wajib',
+      detail: 'Pengguna dapat memakai aplikasi tanpa mendaftar akun.',
+    },
+    {
+      title: 'Iklan resmi Google AdMob',
+      detail: 'Dapat menampilkan iklan sesuai kebijakan Google Play.',
+    },
+  ],
+  lastUpdated: '31 Desember 2026',
+  policySummary:
+    'Ringkasan singkat kebijakan privasi untuk aplikasi ini.',
+  policyArticles: [
+    {
+      number: '01',
+      title: 'Informasi yang Kami Kumpulkan',
+      content:
+        'Airwave Studio tidak mengumpulkan data pribadi sensitif dari aplikasi ini.',
+    },
+    {
+      number: '02',
+      title: 'Layanan Iklan Google AdMob',
+      content:
+        'Aplikasi ini dapat menggunakan Google AdMob yang memproses ID Iklan Android (AAID) sesuai kebijakan privasi Google.',
+    },
+    {
+      number: '03',
+      title: 'Kontak Pengembang',
+      content:
+        'Pertanyaan mengenai privasi dapat dikirimkan ke all.infoloper@gmail.com.',
+    },
+  ],
+};
+
+export default namaAppBaru;
