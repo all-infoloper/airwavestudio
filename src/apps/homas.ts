@@ -9,7 +9,7 @@ const homas: StudioApp = {
   kind: 'app',
   categoryLabel: 'Utilitas · Produktivitas',
   version: '2.4',
-  releaseStatus: 'Aktif di Google Play',
+  releaseStatus: 'Segera Hadir',
   contentRating: 'Semua Umur',
   androidMin: 'Android 8.0+',
   storageMode: 'SQLite Lokal (Offline)',

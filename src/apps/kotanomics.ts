@@ -9,7 +9,7 @@ const kotanomics: StudioApp = {
   kind: 'game',
   categoryLabel: 'Game · Simulasi',
   version: '1.0',
-  releaseStatus: 'Tersedia untuk Android',
+  releaseStatus: 'Tahap Pengujian',
   contentRating: 'Semua Umur',
   androidMin: 'Android 8.0+',
   storageMode: 'Lokal di Perangkat',
@@ -111,6 +111,50 @@ const kotanomics: StudioApp = {
   policyTitle: 'Kebijakan Privasi — Kotanomics',
   policySummary:
     'Kebijakan Privasi ini menjelaskan bagaimana aplikasi Kotanomics mengelola informasi saat Anda menggunakan aplikasi ini.',
+  credits: [
+    {
+      id: 'sfx_level_up',
+      title: '320655__rhodesmas__level-up-01.mp3',
+      author: 'shinephoenixstormcrow',
+      url: 'https://freesound.org/s/337049/',
+      license: 'Attribution 3.0',
+    },
+    {
+      id: 'sfx_tap_ui',
+      title: 'menu click 1',
+      author: 'Tissman',
+      url: 'https://freesound.org/s/531852/',
+      license: 'Creative Commons 0',
+    },
+    {
+      id: 'sfx_demolish',
+      title: 'SYS_undo',
+      author: 'MirMaximus',
+      url: 'https://freesound.org/s/865583/',
+      license: 'Creative Commons 0',
+    },
+    {
+      id: 'sfx_build',
+      title: 'Pop 1',
+      author: 'theplax',
+      url: 'https://freesound.org/s/545201/',
+      license: 'Attribution 4.0',
+    },
+    {
+      id: 'sfx_coin',
+      title: 'Video Game Coin',
+      author: 'harrietniamh',
+      url: 'https://freesound.org/s/415083/',
+      license: 'Attribution 4.0',
+    },
+    {
+      id: 'sfx_alert',
+      title: 'Alert, synth (Wood and Stone UI Sounds)',
+      author: 'packsmithy',
+      url: 'https://freesound.org/s/876763/',
+      license: 'Attribution 4.0',
+    },
+  ],
   policyArticles: [
     {
       number: '01',

@@ -35,10 +35,18 @@ export interface FormulaNote {
   example: string;
 }
 
+export interface AssetCredit {
+  id: string;
+  title: string;
+  author: string;
+  url: string;
+  license: string;
+}
+
 export interface StudioApp {
   /** Urutan tampil di daftar, header, dan footer (angka lebih kecil tampil lebih dulu). */
   order: number;
-  /** ID unik untuk URL: #/apps/<slug> dan #/apps/<slug>/privacy */
+  /** ID unik untuk URL: /apps/<slug> dan /apps/<slug>/privacy */
   slug: string;
   name: string;
   shortTagline: string;
@@ -68,4 +76,5 @@ export interface StudioApp {
   buildingGroups?: BuildingGroup[];
   transportModes?: string[];
   disclaimer?: string;
+  credits?: AssetCredit[];
 }

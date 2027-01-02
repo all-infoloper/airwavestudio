@@ -100,6 +100,50 @@ export function PrivacyPolicyPage({ app, onNavigate }: PrivacyPolicyPageProps) {
           ))}
         </div>
 
+        {/* Creative Commons Audio Attributions */}
+        {app.credits && app.credits.length > 0 && (
+          <section
+            id="atribusi-cc"
+            className="mt-2 pt-6 border-t border-slate-900/8"
+          >
+            <h2 className="font-display text-lg font-bold text-[#061B49]">
+              Atribusi Aset Audio (Creative Commons)
+            </h2>
+            <p className="text-sm text-[#42526B] leading-relaxed mt-1.5">
+              Efek suara berikut digunakan di {app.name} sesuai ketentuan lisensi Creative Commons dari Freesound:
+            </p>
+            <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              {app.credits.map((credit) => (
+                <div
+                  key={credit.id}
+                  className="rounded-xl border border-[#061B49]/10 bg-[#F8FAFD] p-4 flex flex-col gap-1.5 hover:border-[#0066CC]/35 transition-colors"
+                >
+                  <div className="text-sm font-semibold text-[#061B49] leading-snug break-words">
+                    {credit.title}
+                  </div>
+                  <div className="text-xs text-[#42526B] flex flex-wrap items-center gap-x-1.5 gap-y-0.5">
+                    <span>oleh {credit.author}</span>
+                    <span aria-hidden="true">·</span>
+                    <span>{credit.license}</span>
+                  </div>
+                  <div className="font-mono text-[11px] text-[#64748B] break-all">
+                    {credit.id}
+                  </div>
+                  <a
+                    href={credit.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-auto pt-2 inline-flex items-center gap-1 text-xs font-medium text-[#0066CC] hover:underline break-all"
+                  >
+                    <span>{credit.url}</span>
+                    <ExternalLink className="w-3 h-3 shrink-0" aria-hidden="true" />
+                  </a>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
         {/* Metadata & Contact Footer */}
         <footer className="mt-4 pt-6 border-t border-slate-900/8 flex flex-col gap-4">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-[#42526B]">
